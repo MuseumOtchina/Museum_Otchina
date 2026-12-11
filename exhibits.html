@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Экспозиции — Музей «Отчина»</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=PT+Serif:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container">
+
+            <a href="index.html" class="logo" aria-label="Музей «Отчина» — на главную">
+                <svg viewBox="0 0 64 64" aria-hidden="true">
+                    <path d="M32 6 4 20v6h56v-6z" fill="#6e1f26"/>
+                    <rect x="8" y="30" width="8" height="22" fill="#6e1f26"/>
+                    <rect x="22" y="30" width="8" height="22" fill="#6e1f26"/>
+                    <rect x="34" y="30" width="8" height="22" fill="#6e1f26"/>
+                    <rect x="48" y="30" width="8" height="22" fill="#6e1f26"/>
+                    <rect x="4" y="54" width="56" height="6" fill="#6e1f26"/>
+                </svg>
+                <span>Музей<br>«Отчина»</span>
+            </a>
+
+            <nav class="navigation">
+                <a href="index.html">Главная</a>
+                <a href="history.html">История музея</a>
+                <a href="exhibits.html" class="active" aria-current="page">Экспозиции</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+
+        <section class="page-hero">
+            <img src="images/photo2.jpg" alt="Хохломская посуда в витрине музея">
+            <div class="container">
+                <h2>Экспозиции музея</h2>
+            </div>
+        </section>
+
+        <section class="container section">
+            <h2>Наши выставки</h2>
+            <p>В музее представлены предметы, отражающие историю и культурные традиции родного края.</p>
+
+            <div class="swiper exhibit-swiper">
+                <div class="swiper-wrapper">
+                    <figure class="swiper-slide exhibit-card">
+                    <img src="images/photo1.jpg" alt="Накрытый стол с хохломской посудой">
+                    <figcaption>Хохломская роспись<span>Посуда и декор</span></figcaption>
+                </figure>
+                    <figure class="swiper-slide exhibit-card">
+                    <img src="images/photo2.jpg" alt="Чаши и ваза с росписью в витрине">
+                    <figcaption>Работы мастеров<span>Верховая роспись «травка»</span></figcaption>
+                </figure>
+                    <figure class="swiper-slide exhibit-card">
+                    <img src="images/photo3.jpg" alt="Предметы крестьянского быта и народные костюмы">
+                    <figcaption>Крестьянский быт<span>Мебель и костюмы</span></figcaption>
+                </figure>
+                </div>
+                <div class="swiper-pagination"></div>
+                <div class="swiper-button-prev"></div>
+                <div class="swiper-button-next"></div>
+            </div>
+        </section>
+
+        <section class="container section">
+            <h2>Видео о музее</h2>
+            <p>Трёхмерная модель музея, созданная в программе Blender.</p>
+            <video class="museum-video" controls preload="metadata">
+                <source src="video/museum.mp4" type="video/mp4">
+                Ваш браузер не поддерживает видео.
+            </video>
+            <p class="video-description">Продолжительность видео: 15 секунд.</p>
+        </section>
+
+        <section class="container section">
+            <h2>Аудио</h2>
+            <p>Аудиоматериал для знакомства с народной культурой.</p>
+            <audio controls class="museum-audio">
+                <source src="audio/audio.mp3" type="audio/mpeg">
+                Ваш браузер не поддерживает аудио.
+            </audio>
+        </section>
+
+        <section class="container section">
+            <h2>Хохломская роспись</h2>
+            <p>Хохломская роспись — один из самых известных русских народных промыслов. Её узнают по золотистым листьям, красным цветам и ягодам на нарядном фоне. Ниже показан традиционный растительный узор.</p>
+            <figure class="ornament-photo">
+                <img src="images/khokhloma.png" alt="Хохломской растительный узор: красные цветы и золотистые листья">
+                <figcaption>Растительный узор хохломской росписи</figcaption>
+            </figure>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div>
+                <p class="footer-title">Музей «Отчина»</p>
+                <p>Сохраняем историю вместе</p>
+                <p>Посёлок Ковернино, ул. Коммунистов, 44</p>
+            </div>
+            <div class="social">
+                <a href="https://vk.com/" aria-label="ВКонтакте">VK</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

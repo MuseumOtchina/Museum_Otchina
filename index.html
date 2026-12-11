@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Музей «Отчина»</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=PT+Serif:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container">
+
+            <a href="index.html" class="logo" aria-label="Музей «Отчина» — на главную">
+                <svg viewBox="0 0 64 64" aria-hidden="true">
+                    <path d="M32 6 4 20v6h56v-6z" fill="#6e1f26"/>
+                    <rect x="8" y="30" width="8" height="22" fill="#6e1f26"/>
+                    <rect x="22" y="30" width="8" height="22" fill="#6e1f26"/>
+                    <rect x="34" y="30" width="8" height="22" fill="#6e1f26"/>
+                    <rect x="48" y="30" width="8" height="22" fill="#6e1f26"/>
+                    <rect x="4" y="54" width="56" height="6" fill="#6e1f26"/>
+                </svg>
+                <span>Музей<br>«Отчина»</span>
+            </a>
+
+            <nav class="navigation">
+                <a href="index.html" class="active" aria-current="page">Главная</a>
+                <a href="history.html">История музея</a>
+                <a href="exhibits.html">Экспозиции</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+
+        <section class="main-banner">
+            <img src="images/museum.jpg" alt="Здание музея «Отчина»">
+            <div class="banner-text">
+                <h2>Музей «Отчина»</h2>
+                <p>Культурное наследие Ковернинского края</p>
+                <a href="#about" class="button">Узнать больше</a>
+            </div>
+        </section>
+
+        <section class="container section" id="about">
+            <div class="ornament"><i></i></div>
+            <h2>О музее</h2>
+            <p>
+                Музейно-выставочный центр «Отчина» — это место, где сохраняется
+                история нашего края, традиции и культура народа. Он расположен
+                в посёлке Ковернино Нижегородской области.
+            </p>
+            <p>
+                Музей знакомит посетителей с историей родного края, народными
+                традициями и развитием хохломского промысла.
+            </p>
+        </section>
+
+        <section class="info-section">
+            <div class="container">
+                <h2>Информация для посетителей</h2>
+                <ul>
+                    <li>Название: музей «Отчина»</li>
+                    <li>Адрес: ул. Коммунистов, 44</li>
+                    <li>Населённый пункт: посёлок Ковернино</li>
+                    <li>Площадь: 300 м²</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="container section">
+            <div class="location">
+                <svg viewBox="0 0 44 56" aria-hidden="true">
+                    <path d="M22 0C10 0 0 9.5 0 21.5 0 37 22 56 22 56s22-19 22-34.5C44 9.5 34 0 22 0z" fill="#6e1f26"/>
+                    <circle cx="22" cy="21" r="8" fill="#fdf4e6"/>
+                </svg>
+                <div>
+                    <h2>Где мы находимся?</h2>
+                    <p>ул. Коммунистов, 44,<br>посёлок Ковернино</p>
+                    <button type="button" onclick="findLocation()">Найти на карте</button>
+                    <p id="location-result" aria-live="polite"></p>
+                </div>
+            </div>
+        </section>
+
+        <section class="container section">
+            <h2>Обратная связь</h2>
+            <p>Напишите нам — данные сохранятся в вашем браузере.</p>
+
+            <form id="contact-form">
+                <label for="name">Ваше имя</label>
+                <input type="text" id="name" placeholder="Введите имя" required>
+
+                <label for="email">Электронная почта</label>
+                <input type="email" id="email" placeholder="Введите почту" required>
+
+                <label for="message">Сообщение</label>
+                <textarea id="message" placeholder="Введите сообщение" required></textarea>
+
+                <button type="submit">Отправить</button>
+                <p id="form-result" aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div>
+                <p class="footer-title">Музей «Отчина»</p>
+                <p>Сохраняем историю вместе</p>
+                <p>Посёлок Ковернино, ул. Коммунистов, 44</p>
+            </div>
+            <div class="social">
+                <a href="https://vk.com/" aria-label="ВКонтакте">VK</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
